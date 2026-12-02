@@ -6,6 +6,16 @@
 - **仓库**: https://github.com/ProMatheus-ltsc/money-growth-system.git
 - **技术栈**: Cloudflare Pages + Pages Functions + D1（SQLite）+ Vite + React 18 + TypeScript + Tailwind CSS + Hono + ECharts
 
+## 接口文档与数据模型
+
+| 文档 | 内容 |
+|---|---|
+| [docs/API.md](docs/API.md) | 49 个接口端点，按模块分组（认证 / 资产树 / 快照 / 报表 / 负债 / 备份 / AI / PDF 等），含入参与响应字段 |
+| [docs/ER.md](docs/ER.md) | 23 张数据表的 ER 图（Mermaid）+ 字段清单 |
+
+数据落库为 Cloudflare D1（`fam-asset-db`），表结构以 `migrations/*.sql` 为准。
+两份文档均由源码自动提取生成，与代码同步维护。
+
 ## 功能总览
 
 | 模块 | 说明 |
